@@ -60,6 +60,8 @@
 
 <br/><br/>
 
+[![GitHub contribution graph](https://github-readme-insight-terminal-asci.vercel.app/svg/graph?user=YOUR_GITHUB_USERNAME&theme=mac)](https://github-readme-insight-terminal-asci.vercel.app/)
+
 <!-- RETRO TRANSMISSION / FOOTER -->
 <table align="center" width="100%" style="background-color: #090909; border: 2px solid #BFAF8E; border-collapse: collapse;">
   <tr>
