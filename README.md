@@ -59,7 +59,7 @@
 </p>
 
 <br/><br/>
-[![GitHub Streak](https://streak-stats.demolab.com/?shreyashri1011DenverCoder1)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com/shreyashri1011DenverCoder1)](https://git.io/streak-stats)
 <br/><br/>
 
 [![GitHub contribution graph](https://github-readme-insight-terminal-asci.vercel.app/svg/graph?user=shreyashri1011&theme=mac)](https://github-readme-insight-terminal-asci.vercel.app/)
