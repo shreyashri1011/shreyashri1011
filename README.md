@@ -20,16 +20,6 @@
 
 <br/><br/><br/>
 
-<!-- PIXEL MATRIX RAIN ATMOSPHERE -->
-<img src="assets/matrix.svg" width="100%" alt="Subtle Matrix Pixel Rain" />
-
-<br/><br/><br/>
-
-<!-- TECH ARSENAL SECTION -->
-<img src="assets/tech_arsenal.svg" width="100%" alt="Tech Arsenal Terminal Grid" />
-
-<br/><br/>
-
 <!-- TECH ICONS BADGE BAR (CLEAN & MINIMAL: 7 TECHNOLOGIES ONLY) -->
 <p align="center">
   <img src="icons/python.svg" width="36" height="36" alt="Python" /> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -42,21 +32,6 @@
 </p>
 
 <br/><br/><br/>
-
-<!-- PIXEL SPACE DIVIDER 2 -->
-<img src="assets/divider.svg" width="100%" alt="Space Divider" />
-
-<br/><br/><br/>
-
-<!-- RELIABLE INTEGRATED ORBIT TELEMETRY & LANGUAGE MATRIX -->
-<img src="assets/telemetry_stats.svg" width="100%" alt="Orbit Telemetry & Stats Matrix" />
-
-<br/><br/>
-
-<!-- PIXEL SPACE DIVIDER 3 (COMET DISPLAY) -->
-<p align="center">
-  <img src="assets/comet.svg" width="70%" alt="Shooting Comet" />
-</p>
 
 <br/><br/>
 [![GitHub Streak](https://streak-stats.demolab.com/?user=shreyashri1011)](https://git.io/streak-stats)
